@@ -18,3 +18,8 @@ elixir(function(mix) {
   ]);
 });
 ```
+
+Finally, to compile the jQuery-Laravel scripts, you can run this command:
+```bash
+gulp
+```
