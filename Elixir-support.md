@@ -4,7 +4,7 @@ If you don't want to use an asset pipeline package like [Larasset](https://githu
 # Run theses commands in your Laravel root application:
 php artisan vendor:publish --provider="Efficiently\JqueryLaravel\JqueryLaravelServiceProvider" --force
 
-# Optional command: if you want to use the Turbolinks  package (https://github.com/frenzyapp/turbolinks#readme)
+# Optional command: if you want to use the Turbolinks package (https://github.com/frenzyapp/turbolinks#readme)
 php artisan vendor:publish --provider="Frenzy\Turbolinks\TurbolinksServiceProvider" --force
 ```
 
