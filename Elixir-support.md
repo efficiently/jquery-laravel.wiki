@@ -3,6 +3,7 @@ If you don't want to use an asset pipeline package like [Larasset](https://githu
 ```bash
 # Run theses commands in your Laravel root application:
 php artisan vendor:publish --provider="Efficiently\JqueryLaravel\JqueryLaravelServiceProvider" --force
+# Optional if you want to use the Turbolinks  package (https://github.com/frenzyapp/turbolinks#readme)
 php artisan vendor:publish --provider="Frenzy\Turbolinks\TurbolinksServiceProvider" --force
 ```
 
@@ -14,7 +15,7 @@ elixir(function(mix) {
     'jquery.turbolinks.js',
     'jquery_ujs.js',
     'app.js',
-    'turbolinks.js'// Optional: if you want to use https://github.com/frenzyapp/turbolinks#readme
+    'turbolinks.js'// Optional: if you want to use the Turbolinks package
   ]);
 });
 ```
