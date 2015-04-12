@@ -13,7 +13,7 @@ php artisan vendor:publish --provider="Frenzy\Turbolinks\TurbolinksServiceProvid
 elixir(function(mix) {
   mix.scripts([
     'jquery.js',
-    'jquery.turbolinks.js',
+    'jquery.turbolinks.js',// Optional: if you want to use the Turbolinks package
     'jquery_ujs.js',
     'app.js',
     'turbolinks.js'// Optional: if you want to use the Turbolinks package
