@@ -23,7 +23,7 @@ class Controller extends BaseController
     use \Efficiently\JqueryLaravel\ControllerAdditions;
 
     /**
-     * The layout that should be used for responses.
+     * The default layout path that should be used for responses.
      */
     protected $layout = 'layouts.app';
     //...
