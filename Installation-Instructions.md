@@ -23,3 +23,5 @@ class Controller extends BaseController
     use \Efficiently\JqueryLaravel\ControllerAdditions;
     //...
 }
+```
+Then, you should read this page [Complete tutorial with the Larasset package](https://github.com/efficiently/larasset/wiki/Server-generated-JavaScript-Responses)
