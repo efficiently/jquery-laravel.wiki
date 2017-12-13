@@ -1,4 +1,14 @@
-In your Laravel application, install jQuery Laravel package:
+In your Laravel application, edit the `composer.json` file. At the bottom, add or replace the line `"minimum-stability": "stable"` by:
+
+```javascript
+    // bottom of your composer.json file, don't copy/paste this comment!
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
+```
+_See [this file](https://github.com/efficiently/jquery-laravel/blob/2.2.0/composer.json#L57) for a concrete example._
+
+Then install the jQuery Laravel package:
 ```php
 composer require efficiently/jquery-laravel:2.2.*
 ```
