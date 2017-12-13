@@ -10,15 +10,23 @@ php artisan vendor:publish --provider="Frenzy\Turbolinks\TurbolinksServiceProvid
 
 ```javascript
 // Add this code in your webpack.mix.js:
-mix.sass('resources/assets/sass/app.scss', 'public/css')
-   .combine([
-      'resources/assets/js/jquery.js',
-      'resources/assets/js/turbolinks-jquery.js',// Optional: if you want to use the Turbolinks package
-      'resources/assets/js/jquery_ujs.js',
-      'resources/assets/js/app.js',
-      'resources/assets/js/turbolinks.js'// Optional: if you want to use the Turbolinks package
-    ], 'public/js/app.js').minify('public/js/app.js')
-    .version();
+mix.js('resources/assets/js/app.js', 'public/js')
+   .sass('resources/assets/sass/app.scss', 'public/css')
+   .minify('public/js/app.js')
+   .version();
+```
+
+If you use [Bootstrap](https://getbootstrap.com), you should edit the `resources/assets/js/bootstrap.js`, to comment or remove this line:
+```javascript
+    window.$ = window.jQuery = require('jquery');
+```
+Then edit the `resources/assets/js/app.js` file, to replace the line `require('./bootstrap');` by:
+```javascript
+global.$ = global.jQuery = require('./jquery');
+require('./turbolinks-jquery.js'); // Optional: if you want to use the Turbolinks package
+require('./bootstrap');
+require('./jquery_ujs');
+require('./turbolinks.js'); // Optional: if you want to use the Turbolinks package
 ```
 
 Finally, to compile the jQuery-Laravel scripts, run this Laravel Mix command:
