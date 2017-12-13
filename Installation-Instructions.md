@@ -43,4 +43,4 @@ class Controller extends BaseController
 ```
 Then, you should read this page [Complete tutorial with the Larasset package](https://github.com/efficiently/larasset/wiki/Server-generated-JavaScript-Responses)
 
-Or read this page to configure [[Laravel Elixir|Elixir-support]] or [[Laravel Mix|Laravel-Mix-support]]
+Or read one of these pages to configure [[Laravel Elixir|Elixir-support]] or [[Laravel Mix|Laravel-Mix-support]]
