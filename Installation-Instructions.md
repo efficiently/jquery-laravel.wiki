@@ -41,6 +41,44 @@ class Controller extends BaseController
     //...
 }
 ```
+
+Since [Laravel 5.3.29](https://github.com/laravel/framework/tree/v5.3.29), if you get this Error Exception:
+```
+Missing argument 1 for App\Http\Controllers\Controller::redirectTo(),
+called in /home/username/my_app/vendor/laravel/framework/src/Illuminate/Foundation/Auth/RedirectsUsers.php on line 15
+and defined in /home/username/my_app/vendor/efficiently/jquery-laravel/src/Efficiently/JqueryLaravel/ControllerAdditions.php line 93
+```
+
+Here the workaround:
+
+In your `app/Http/Controllers/Auth/LoginController.php`, `app/Http/Controllers/Auth/RegisterController.php` and `app/Http/Controllers/Auth/ResetPasswordController.php` files , you should replace the `redirectTo()` call to `redirectUserTo()`.
+```php
+//...
+class LoginController extends Controller
+{
+    //...
+
+    /**
+     * Get the post register / login redirect path.
+     * And keep Efficiently\JqueryLaravel\ControllerAdditions::redirectTo()
+     *
+     * @see https://github.com/efficiently/jquery-laravel/issues/1
+     * @return string
+     */
+    public function redirectPath()
+    {
+        if (method_exists($this, 'redirectUserTo')) {
+            return $this->redirectUserTo();
+        }
+        return property_exists($this, 'redirectTo') ? $this->redirectTo : '/home';
+    }
+}
+```
+
+So the [`ControllerAdditions::redirectTo()`](https://github.com/efficiently/jquery-laravel/blob/2.2/src/Efficiently/JqueryLaravel/ControllerAdditions.php#L93) method works again 😸
+
+_Source: https://github.com/laravel/framework/pull/16896_
+
 Then, you should read this page [Complete tutorial with the Larasset package](https://github.com/efficiently/larasset/wiki/Server-generated-JavaScript-Responses)
 
 Or read one of these pages to configure [[Laravel Elixir|Elixir-support]] or [[Laravel Mix|Laravel-Mix-support]]
