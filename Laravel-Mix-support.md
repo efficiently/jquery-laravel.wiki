@@ -21,31 +21,32 @@ mix.js('resources/assets/js/app.js', 'public/js')
    .version();
 ```
 
-You should edit the `resources/assets/js/bootstrap.js`, to comment or remove this line:
+You should edit the `resources/assets/js/bootstrap.js`, to replace these lines:
 ```javascript
     window.$ = window.jQuery = require('jquery');
+    require('bootstrap-sass');
 ```
-Then edit the `resources/assets/js/app.js` file, to replace the line `require('./bootstrap');` by:
+By the code below, you can uncomment some lines according to your needs:
 ```javascript
-global.$ = global.jQuery = require('jquery');
+    window.$ = window.jQuery = require('jquery');
 
-// [Optional] If you want to use the Turbolinks package
-// See: https://github.com/wshostak/turbolinks-jquery
-// require('./turbolinks-jquery');
+    // [Optional] If you want to use the Turbolinks package
+    // See: https://github.com/wshostak/turbolinks-jquery
+    // require('./turbolinks-jquery');
 
-require('./bootstrap');
+    require('bootstrap-sass');
 
-require('./jquery_ujs');
-// or if you can install the jquery-ujs module, with this command:
-//   npm install --save jquery-ujs
-// See: https://github.com/rails/jquery-ujs
-// require('jquery-ujs');
+    require('./jquery_ujs');
+    // or if you can install the jquery-ujs module, with this command:
+    //   npm install --save jquery-ujs
+    // See: https://github.com/rails/jquery-ujs
+    // require('jquery-ujs');
 
-// [Optional] If you want to use the Turbolinks package, install the JS module with this command:
-//   npm install --save turbolinks
-// See: https://github.com/turbolinks/turbolinks
-// global.Turbolinks = require('turbolinks');
-// Turbolinks.start();
+    // [Optional] If you want to use the Turbolinks package, install the JS module with this command:
+    //   npm install --save turbolinks
+    // See: https://github.com/turbolinks/turbolinks
+    // window.Turbolinks = require('turbolinks');
+    // Turbolinks.start();
 ```
 
 Edit the `resources/views/layouts/app.blade.php` file to move the `<script src="{{ asset('js/app.js') }}"></script>` line inside the `<head>` tag just after the `<link href="{{ asset('css/app.css') }}" rel="stylesheet">` line, like this:
