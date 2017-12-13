@@ -21,7 +21,7 @@ mix.js('resources/assets/js/app.js', 'public/js')
    .version();
 ```
 
-If you use [Bootstrap](https://getbootstrap.com), you should edit the `resources/assets/js/bootstrap.js`, to comment or remove this line:
+You should edit the `resources/assets/js/bootstrap.js`, to comment or remove this line:
 ```javascript
     window.$ = window.jQuery = require('jquery');
 ```
