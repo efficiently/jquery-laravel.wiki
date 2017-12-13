@@ -22,7 +22,7 @@ If you use [Bootstrap](https://getbootstrap.com), you should edit the `resources
 ```
 Then edit the `resources/assets/js/app.js` file, to replace the line `require('./bootstrap');` by:
 ```javascript
-global.$ = global.jQuery = require('./jquery');
+global.$ = global.jQuery = require('jquery');
 require('./turbolinks-jquery.js'); // Optional: if you want to use the Turbolinks package
 require('./bootstrap');
 require('./jquery_ujs');
