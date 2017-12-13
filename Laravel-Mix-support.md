@@ -36,10 +36,13 @@ global.$ = global.jQuery = require('jquery');
 require('./bootstrap');
 
 require('./jquery_ujs');
-// or if you add the jquery-ujs module to your package.json file:
+// or if you can install the jquery-ujs module, with this command:
+//   npm install --save jquery-ujs
+// See: https://github.com/rails/jquery-ujs
 // require('jquery-ujs');
 
-// [Optional] If you want to use the Turbolinks package
+// [Optional] If you want to use the Turbolinks package, install the JS module with this command:
+//   npm install --save turbolinks
 // See: https://github.com/turbolinks/turbolinks
 // require('turbolinks');
 ```
