@@ -12,7 +12,7 @@ Then install the jQuery Laravel package:
 ```php
 composer require efficiently/jquery-laravel:2.2.*
 ```
-Add this service provider to your `config/app.php` file:
+If your Laravel version is below 5.5, add this service provider to your `config/app.php` file:
 ```php
 Efficiently\JqueryLaravel\JqueryLaravelServiceProvider::class,
 ```
