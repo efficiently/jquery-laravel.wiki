@@ -44,7 +44,8 @@ require('./jquery_ujs');
 // [Optional] If you want to use the Turbolinks package, install the JS module with this command:
 //   npm install --save turbolinks
 // See: https://github.com/turbolinks/turbolinks
-// require('turbolinks');
+// global.Turbolinks = require('turbolinks');
+// Turbolinks.start();
 ```
 
 Finally, to compile the jQuery-Laravel scripts, run this Laravel Mix command:
