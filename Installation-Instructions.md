@@ -34,6 +34,8 @@ class Controller extends BaseController
 
     /**
      * The default layout path that should be used for responses.
+     * You should run this command, if you don't have a resources/views/layouts/app.blade.php file:
+     *    php artisan make:auth
      */
     protected $layout = 'layouts.app';
     //...
