@@ -48,6 +48,20 @@ require('./jquery_ujs');
 // Turbolinks.start();
 ```
 
+Edit the `resources/views/layouts/app.blade.php` file to move the `<script src="{{ asset('js/app.js') }}"></script>` line inside the `<head>` tag just after the `<link href="{{ asset('css/app.css') }}" rel="stylesheet">` line, like this:
+
+```html
+<head>
+    <!-- ... -->
+
+    <!-- Styles -->
+    <link href="{{ asset('css/app.css') }}" rel="stylesheet">
+
+    <!-- Scripts -->
+    <script src="{{ asset('js/app.js') }}"></script>
+</head>
+```
+
 Finally, to compile the jQuery-Laravel scripts, run this Laravel Mix command:
 ```bash
 npm run dev
