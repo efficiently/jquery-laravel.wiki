@@ -1,6 +1,6 @@
 If you don't want to use an asset pipeline package like [Larasset](https://github.com/efficiently/larasset/tree/1.0#readme) you can use [jQuery-Laravel](https://github.com/efficiently/jquery-laravel/tree/2.0#readme) with [Laravel Mix](https://laravel.com/docs/5.5/mix).
 
-In your Laravel root application
+In your Laravel application root
 
 [Optional] To publish `jQuery-Laravel` JavaScript libraries in your `resources/assets/js` directory,
 run this command:
