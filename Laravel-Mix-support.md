@@ -17,7 +17,6 @@ Add/replace the code below in your `webpack.mix.js` file:
 ```javascript
 mix.js('resources/assets/js/app.js', 'public/js')
    .sass('resources/assets/sass/app.scss', 'public/css')
-   .minify('public/js/app.js')
    .version();
 ```
 
