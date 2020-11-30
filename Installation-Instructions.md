@@ -6,7 +6,7 @@ In your Laravel application, edit the `composer.json` file. At the bottom, add o
     "prefer-stable": true
 }
 ```
-_See [this file](https://github.com/efficiently/jquery-laravel/blob/2.3.0/composer.json#L57) for a concrete example._
+_See [this file](https://github.com/efficiently/jquery-laravel/blob/2.4.2/composer.json#L63) for a concrete example._
 
 Then install the jQuery Laravel package:
 ```php
@@ -75,7 +75,7 @@ class LoginController extends Controller
 }
 ```
 
-So the [`ControllerAdditions::redirectTo()`](https://github.com/efficiently/jquery-laravel/blob/2.3/src/Efficiently/JqueryLaravel/ControllerAdditions.php#L119) method works again 😸
+So the [`ControllerAdditions::redirectTo()`](https://github.com/efficiently/jquery-laravel/blob/2.4/src/Efficiently/JqueryLaravel/ControllerAdditions.php#L134) method works again 😸
 
 _Source: https://github.com/laravel/framework/pull/16896_
 
