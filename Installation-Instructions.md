@@ -10,7 +10,7 @@ _See [this file](https://github.com/efficiently/jquery-laravel/blob/2.3.0/compos
 
 Then install the jQuery Laravel package:
 ```php
-composer require efficiently/jquery-laravel:2.3.*
+composer require efficiently/jquery-laravel:2.4.*
 ```
 If your Laravel version is below 5.5, add this service provider to your `config/app.php` file:
 ```php
