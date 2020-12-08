@@ -1,4 +1,4 @@
-If you don't want to use an asset pipeline package like [Larasset](https://github.com/efficiently/larasset/tree/1.0#readme) you can use [jQuery-Laravel](https://github.com/efficiently/jquery-laravel/tree/2.4#readme) with [Laravel Mix](https://laravel.com/docs/5.5/mix).
+If you don't want to use an asset pipeline package like [Larasset](https://github.com/efficiently/larasset/tree/1.0#readme) you can use [jQuery-Laravel](https://github.com/efficiently/jquery-laravel/tree/2.5#readme) with [Laravel Mix](https://laravel.com/docs/6.x/mix).
 
 In your Laravel application root
 
@@ -48,17 +48,17 @@ By the code below, you can uncomment some lines according to your needs:
     // Turbolinks.start();
 ```
 
-Edit the `resources/views/layouts/app.blade.php` file to move the `<script src="{{ asset('js/app.js') }}"></script>` line inside the `<head>` tag just after the `<link href="{{ asset('css/app.css') }}" rel="stylesheet">` line, like this:
+Edit the `resources/views/layouts/app.blade.php` file to move the `<script src="{{ mix('js/app.js') }}"></script>` line inside the `<head>` tag just after the `<link href="{{ mix('css/app.css') }}" rel="stylesheet">` line, like this:
 
 ```html
 <head>
     <!-- ... -->
 
     <!-- Styles -->
-    <link href="{{ asset('css/app.css') }}" rel="stylesheet">
+    <link href="{{ mix('css/app.css') }}" rel="stylesheet">
 
     <!-- Scripts -->
-    <script src="{{ asset('js/app.js') }}"></script>
+    <script src="{{ mix('js/app.js') }}"></script>
 </head>
 ```
 
